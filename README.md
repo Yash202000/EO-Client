@@ -241,6 +241,10 @@ Configuration priority:
 1. Add translations in `src/i18n/locales/`
 2. Use `useTranslation` hook in components
 
+### Code Health
+CI fails a PR that adds `any` types, lint warnings, hard-coded colours or raw HTML elements.
+See [code-health/README.md](code-health/README.md).
+
 ## License
 
 Proprietary - All rights reserved

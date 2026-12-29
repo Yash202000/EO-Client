@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "type-check": "tsc --noEmit",
     "lint": "eslint .",
+    "code-health": "node scripts/code-health.mjs",
     "preview": "vite preview",
     "prepare": "husky",
     "test:e2e": "playwright test",
